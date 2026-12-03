@@ -45,7 +45,7 @@ export function createServer(options: { fetcher?: typeof fetch; apiKey?: string;
   const fetcher = options.fetcher ?? fetch;
   const apiKey = options.apiKey?.trim();
   const catalog = makeCatalog(fetcher, options.now);
-  const server = new McpServer({ name: "quickrouter-mcp-server", version: "0.1.0" });
+  const server = new McpServer({ name: "quickrouter-mcp-server", version: "0.1.1" });
 
   server.registerTool("list_models", {
     description: "List QuickRouter models and their advertised endpoint URLs. Supports keyword and provider-family filters. Uses public pricing without credentials.",

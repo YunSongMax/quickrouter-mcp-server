@@ -1,7 +1,7 @@
 {
   "name": "quickrouter-mcp-server",
-  "version": "0.1.0",
-  "mcpName": "io.github.yunsongmax/quickrouter-mcp-server",
+  "version": "0.1.1",
+  "mcpName": "io.github.YunSongMax/quickrouter-mcp-server",
   "description": "Local MCP server for QuickRouter model discovery, group pricing, cost estimates, and text chat.",
   "license": "MIT",
   "type": "module",
