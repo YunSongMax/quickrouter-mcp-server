@@ -2,21 +2,23 @@
 
 A local Model Context Protocol server for browsing QuickRouter models and pricing, estimating text-token costs, and sending non-streaming text chat requests. The server communicates over stdio and requires Node.js 20 or newer.
 
+[![QuickRouter MCP Server on Glama](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server)
+
 ## Run
 
-After this package is available on npm:
+Run the [npm package](https://www.npmjs.com/package/quickrouter-mcp-server):
 
 ```sh
 npx -y quickrouter-mcp-server
 ```
 
-To run from source before publication, run `npm ci`, then `npm run build` and `node dist/index.js`. Set the client command to `node` and its first argument to the absolute path of `dist/index.js`. The process waits for MCP messages on stdin.
+To run from source, run `npm ci`, then `npm run build` and `node dist/index.js`. Set the client command to `node` and its first argument to the absolute path of `dist/index.js`. The process waits for MCP messages on stdin.
 
 The three catalog tools work without a key. To enable chat, set `QUICKROUTER_API_KEY` in the local server process environment. Get a key from the [QuickRouter console](https://api.quickrouter.ai/console/token). Keep it out of source control. Chat sends the selected model ID and message text to `https://api.quickrouter.ai/v1/chat/completions` and may incur charges. Catalog tools fetch `https://quickrouter.ai/api/model-pricing` without the key.
 
 ## Client configuration
 
-These examples use the npm command after publication. For the local build, substitute the `node` command and script path described above. If a GUI client cannot find `npx`, use the absolute path returned by `command -v npx` on macOS or Linux, or `where npx` on Windows.
+These examples use the npm package. For the local build, substitute the `node` command and script path described above. If a GUI client cannot find `npx`, use the absolute path returned by `command -v npx` on macOS or Linux, or `where npx` on Windows.
 
 ### Claude Desktop
 
