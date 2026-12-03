@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yunsongmax/quickrouter-mcp-server",
+  "title": "QuickRouter MCP Server",
+  "description": "Browse QuickRouter models and rates, estimate token costs, and send text chat requests.",
+  "repository": {"url": "https://github.com/YunSongMax/quickrouter-mcp-server", "source": "github"},
+  "websiteUrl": "https://quickrouter.ai/",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "quickrouter-mcp-server",
+      "version": "0.1.0",
+      "transport": {"type": "stdio"},
+      "environmentVariables": [
+        {
+          "name": "QUICKROUTER_API_KEY",
+          "description": "Required for chat_completion only. Model lookup and pricing work without a key.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

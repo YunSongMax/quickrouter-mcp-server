@@ -1,0 +1,21 @@
+{
+  "name": "quickrouter-mcp-server",
+  "version": "0.1.0",
+  "mcpName": "io.github.yunsongmax/quickrouter-mcp-server",
+  "description": "Local MCP server for QuickRouter model discovery, group pricing, cost estimates, and text chat.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://quickrouter.ai/",
+  "repository": {"type": "git", "url": "git+https://github.com/YunSongMax/quickrouter-mcp-server.git"},
+  "bin": {"quickrouter-mcp-server": "./dist/index.js"},
+  "engines": {"node": ">=20"},
+  "files": ["dist/index.js", "server.json"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsup src/index.ts --format esm --target node20 --clean",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {"@modelcontextprotocol/sdk": "1.32.2", "zod": "4.6.7"},
+  "devDependencies": {"@types/node": "^20.0.0", "tsup": "8.5.1", "typescript": "~6.0.0", "vitest": "3.2.7"}
+}
