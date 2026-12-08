@@ -3,6 +3,7 @@
 A local Model Context Protocol server for browsing QuickRouter models and pricing, estimating text-token costs, and sending non-streaming text chat requests. The server communicates over stdio and requires Node.js 20 or newer.
 
 [![QuickRouter MCP Server on Glama](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server)
+[![M8ven Score](https://m8ven.ai/badge/mcp/yunsongmax-quickrouter-mcp-server-f7ytj7?v=5a824961402d3fbc9ca54f912d1c23cf)](https://m8ven.ai/mcp/yunsongmax-quickrouter-mcp-server-f7ytj7?s=readme)
 
 ## Run
 
