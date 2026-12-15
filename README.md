@@ -5,6 +5,8 @@ A local Model Context Protocol server for browsing QuickRouter models and pricin
 [![QuickRouter MCP Server on Glama](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server)
 [![M8ven Score](https://m8ven.ai/badge/mcp/yunsongmax-quickrouter-mcp-server-f7ytj7?v=5a824961402d3fbc9ca54f912d1c23cf)](https://m8ven.ai/mcp/yunsongmax-quickrouter-mcp-server-f7ytj7?s=readme)
 
+**Resources:** [QuickRouter API Gateway](https://quickrouter.ai) · [Live Model Catalog & Pricing](https://quickrouter.ai/models) · [Antigravity & IDE Setup Docs](https://doc.quickrouter.ai/docs/tutorial-antigravity.html) · [MCP Setup Walkthrough](https://quickrouter.ai/blog/antigravity-mcp-server-setup-guide)
+
 ## Run
 
 Run the [npm package](https://www.npmjs.com/package/quickrouter-mcp-server):
