@@ -1,5 +1,7 @@
 # QuickRouter MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yunsongmax-quickrouter-mcp-server-f6dac201/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yunsongmax-quickrouter-mcp-server-f6dac201)
+
 A local Model Context Protocol server for browsing QuickRouter models and pricing, estimating text-token costs, and sending non-streaming text chat requests. The server communicates over stdio and requires Node.js 20 or newer.
 
 [![QuickRouter MCP Server on Glama](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/YunSongMax/quickrouter-mcp-server)
